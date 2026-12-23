@@ -2,71 +2,157 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vexo AI - AI Video Generator | Create Videos From One Idea</title>
-<meta name="description" content="Vexo AI is an AI video generator. Type one idea and get a complete video with voice, captions and music. 13 video types, 13 voices, start free with 100 tokens. No login needed. Created by Daim.">
-<meta name="keywords" content="Vexo AI, AI video generator, text to video AI, AI video maker, free AI video generator, AI voiceover video, video with captions, AI shorts generator, facts video maker, story video generator, horror video AI, anime video generator, gaming video AI">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vexo AI - AI Video Generator | Type a Topic, Vexo Makes Your Video</title>
+<meta name="description" content="Vexo AI is an AI video generator. Type a topic and Vexo makes your complete video with voice, captions and music. 13 video types, 13 voices, AI Face, AutoPost and API. Start free with 100 tokens.">
+<meta name="keywords" content="Vexo AI, AI video generator, text to video AI, AI video maker, free AI video generator, AI voiceover, AI captions, AutoPost, AI Face">
 <meta name="author" content="Daim">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#061a3a">
+<meta name="theme-color" content="#04122e">
 <link rel="canonical" href="https://vexoai.dpdns.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vexo AI">
 <meta property="og:title" content="Vexo AI - AI Video Generator">
-<meta property="og:description" content="One idea. Full video. Done. Create a complete video with voice, captions and music. Start free with 100 tokens.">
+<meta property="og:description" content="Type a topic. Vexo makes your video - voice, captions and music included. Start free with 100 tokens.">
 <meta property="og:url" content="https://vexoai.dpdns.org/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Vexo AI - AI Video Generator">
-<meta name="twitter:description" content="Type one idea and Vexo AI makes your complete video with voice, captions and music.">
+<meta name="twitter:description" content="Type a topic and Vexo makes your complete video with voice, captions and music.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%230b2a63' stroke='%2338bdf8' stroke-width='6'/%3E%3Ccircle cx='35' cy='42' r='6' fill='%237dd3fc'/%3E%3Ccircle cx='65' cy='42' r='6' fill='%237dd3fc'/%3E%3Cpath d='M30 68 Q50 82 70 68' stroke='%2338bdf8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:radial-gradient(1000px 600px at 50% -10%,#1450b4 0%,#0a2a63 38%,#04122e 72%,#020918 100%);color:#eaf2ff;text-align:center;min-height:100vh}
-main{max-width:980px;margin:0 auto;padding:72px 24px 56px}
-.badge{display:inline-block;padding:8px 16px;border:1px solid rgba(125,190,255,.55);border-radius:999px;background:rgba(37,99,235,.18);color:#bcd9ff;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
-h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:24px 0 16px;background:linear-gradient(90deg,#ffffff,#8fc2ff 55%,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(20px,3vw,27px);line-height:1.55;color:#dbeafe;max-width:780px;margin:0 auto}
-.btn{display:inline-block;margin-top:34px;padding:18px 40px;background:linear-gradient(90deg,#2563eb,#0ea5e9);color:#fff;font-size:21px;font-weight:700;text-decoration:none;border-radius:999px;box-shadow:0 14px 36px rgba(14,165,233,.42)}
-.btn:hover{filter:brightness(1.12)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:52px 0 8px;text-align:left}
-.card{background:rgba(10,35,80,.62);border:1px solid rgba(125,190,255,.28);border-radius:20px;padding:24px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
-.card h2,.card h3{color:#fff;margin:0 0 10px}.card p,.card li{color:#c7dcff;line-height:1.65}
-section{text-align:left;margin-top:52px}section>h2{font-size:34px;text-align:center;color:#fff}
-details{background:rgba(10,35,80,.62);border:1px solid rgba(125,190,255,.28);border-radius:16px;padding:18px 22px;margin:12px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;color:#fff}details p{color:#c7dcff;line-height:1.65}
-footer{margin-top:60px;color:#93b8ea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#eaf4ff;background:#020817;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 560px at 50% -8%,#1d4ed8 0,#0a2a63 38%,#020817 72%)}
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none}.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#bae6fd;box-shadow:0 0 10px #38bdf8;animation:tw 2.8s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(2,10,32,.78);border-bottom:1px solid rgba(125,211,252,.22)}
+nav{display:flex;align-items:center;gap:18px;padding:14px 0}.logo{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:900;letter-spacing:.5px;margin-right:auto}.logo b{color:#38bdf8}.orb{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0f2fe,#38bdf8 35%,#1d4ed8 75%);box-shadow:0 0 26px #0ea5e9;animation:pulse 2.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 46px #38bdf8}}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{padding:9px 11px;border-radius:999px;color:#bfdbfe;font-weight:650;font-size:15px}.links a:hover{background:rgba(56,189,248,.16);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;border-radius:999px;background:linear-gradient(90deg,#2563eb,#06b6d4);color:#fff;font-weight:850;box-shadow:0 12px 38px rgba(14,165,233,.45);border:1px solid rgba(186,230,253,.55);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}.btn.small{padding:11px 20px}.btn.ghost{background:rgba(14,60,130,.45);box-shadow:none}
+.hero{text-align:center;padding:64px 0 30px}.badge{display:inline-block;padding:8px 17px;border:1px solid rgba(125,211,252,.6);border-radius:999px;background:rgba(37,99,235,.2);color:#bae6fd;letter-spacing:2px;font-size:13px;font-weight:800}
+.face{width:min(330px,78vw);margin:26px auto 6px;animation:float 4.5s ease-in-out infinite;filter:drop-shadow(0 0 34px rgba(56,189,248,.75))}
+@keyframes float{50%{transform:translateY(-14px)}}
+.ring{transform-origin:center;animation:spin 18s linear infinite}.ring2{transform-origin:center;animation:spin 26s linear infinite reverse}@keyframes spin{to{transform:rotate(360deg)}}
+.eye{transform-origin:center;animation:blink 4.2s infinite}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.wave{stroke-dasharray:8 7;animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-30}}
+h1{font-size:clamp(42px,7vw,78px);line-height:1.03;margin:18px auto 16px;max-width:950px;background:linear-gradient(92deg,#fff,#93c5fd 45%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(19px,2.6vw,26px);line-height:1.55;color:#c7dcff;max-width:800px;margin:0 auto}
+.prompt{max-width:820px;margin:36px auto 14px;background:rgba(6,28,72,.78);border:1px solid rgba(125,211,252,.45);border-radius:26px;padding:20px;box-shadow:0 24px 70px rgba(0,0,0,.45),inset 0 0 40px rgba(37,99,235,.18);text-align:left}
+.prompt label{font-weight:850;color:#bae6fd}.prompt textarea{width:100%;min-height:92px;margin:12px 0 14px;resize:vertical;border-radius:16px;border:1px solid rgba(125,211,252,.35);background:rgba(2,12,36,.85);color:#fff;padding:16px;font:inherit;font-size:18px;outline:none}.prompt textarea:focus{border-color:#38bdf8;box-shadow:0 0 0 4px rgba(56,189,248,.18)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}.muted{color:#93b8ea;line-height:1.65}
+section{padding:64px 0 10px}h2{font-size:clamp(30px,4.5vw,46px);text-align:center;margin:0 0 12px}.sub{text-align:center;color:#a9c8f5;max-width:760px;margin:0 auto 32px;line-height:1.65;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:11px;justify-content:center;max-width:980px;margin:auto}.chip{cursor:pointer;border:1px solid rgba(125,211,252,.45);background:rgba(10,42,96,.72);color:#dbeafe;padding:12px 20px;border-radius:999px;font:inherit;font-weight:750;transition:.18s}.chip:hover,.chip.on{background:linear-gradient(90deg,#2563eb,#0891b2);color:#fff;box-shadow:0 8px 28px rgba(14,165,233,.45);transform:translateY(-2px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:linear-gradient(160deg,rgba(17,55,120,.78),rgba(5,22,56,.82));border:1px solid rgba(125,211,252,.28);border-radius:22px;padding:24px;box-shadow:0 18px 44px rgba(0,0,0,.32)}.card h3{margin:0 0 10px;font-size:21px}.card p,.card li{color:#c7dcff;line-height:1.65}.icon{font-size:32px;margin-bottom:12px;filter:drop-shadow(0 0 12px #38bdf8)}
+.voices{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.voice{text-align:center}.avatar{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:28px;font-weight:900;color:#e0f2fe;background:radial-gradient(circle at 32% 28%,#7dd3fc,#2563eb 62%,#172554);box-shadow:0 0 28px rgba(56,189,248,.65)}.tag{display:inline-block;padding:4px 11px;border-radius:999px;background:rgba(56,189,248,.16);color:#7dd3fc;font-size:13px;font-weight:750}
+.price{font-size:42px;font-weight:950;color:#fff}.price span{font-size:16px;color:#93b8ea}.pop{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,.35),0 22px 60px rgba(14,165,233,.3);transform:translateY(-6px)}
+ul{padding-left:20px}details{background:rgba(8,34,84,.72);border:1px solid rgba(125,211,252,.28);border-radius:16px;padding:18px 22px;margin:12px auto;max-width:880px}summary{cursor:pointer;font-weight:800;font-size:18px}details p{color:#c7dcff;line-height:1.65}
+.cta{text-align:center;background:linear-gradient(145deg,rgba(29,78,216,.55),rgba(8,47,110,.65));border:1px solid rgba(125,211,252,.45);border-radius:30px;padding:52px 24px;margin:64px 0;box-shadow:0 30px 80px rgba(14,165,233,.25)}
+footer{border-top:1px solid rgba(125,211,252,.2);padding:34px 0 46px;color:#93b8ea;text-align:center;margin-top:56px}
+@media(max-width:900px){.links{display:none}nav{gap:8px}.hero{padding-top:42px}}
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Vexo AI?","acceptedAnswer":{"@type":"Answer","text":"Vexo AI is an AI video generator. You type one idea and it makes a complete video with voice, captions and music."}},{"@type":"Question","name":"Do I need to log in to use Vexo AI?","acceptedAnswer":{"@type":"Answer","text":"No. You can start free with 100 tokens and no login is needed."}},{"@type":"Question","name":"What kinds of videos can I make with Vexo AI?","acceptedAnswer":{"@type":"Answer","text":"Vexo AI offers 13 video types, including facts, stories, horror, anime and gaming videos."}}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Vexo AI?","acceptedAnswer":{"@type":"Answer","text":"Vexo AI is an AI video generator created by Daim. Type a topic and Vexo makes a complete video with voice, captions and music."}},{"@type":"Question","name":"Do I need to log in or pay to start?","acceptedAnswer":{"@type":"Answer","text":"No login is needed to start, and you start free with 100 tokens."}},{"@type":"Question","name":"What kinds of videos can I make?","acceptedAnswer":{"@type":"Answer","text":"There are 13 video types and 13 voices to choose from in Vexo AI."}}]}</script>
 </head>
 <body>
-<main>
-<span class="badge">AI Video Generator</span>
-<h1>Vexo AI - AI Video Generator</h1>
-<p class="lead">One idea. Full video. Done.<br>Type one idea and Vexo AI makes your complete video with voice, captions and music.</p>
-<a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkI6Zw3bWPA9kYc">Try Vexo AI Free</a>
-<div class="grid">
-<article class="card"><h2>13 Video Types</h2><p>Create facts, stories, horror, anime, gaming and more - pick the style that fits your idea.</p></article>
-<article class="card"><h2>13 Voices</h2><p>Choose from 13 voices so your video sounds right for your audience and topic.</p></article>
-<article class="card"><h2>Start Free</h2><p>Start free with 100 tokens. No login needed - just bring one idea and press create.</p></article>
+<div class="bg"></div><div class="stars" aria-hidden="true"></div>
+<header><div class="wrap"><nav aria-label="Main navigation">
+<a class="logo" href="#home"><span class="orb"></span>VEXO<b>AI</b></a>
+<div class="links"><a href="#home">Home</a><a href="#create">Create</a><a href="#voices">Voices</a><a href="#library">Library</a><a href="#autopost">AutoPost</a><a href="#api">API</a><a href="#billing">Billing</a><a href="#credits">Credits</a><a href="#ai-face">AI Face</a></div>
+<a class="btn small" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Download App</a>
+</nav></div></header>
+<main class="wrap">
+<section class="hero" id="home">
+<span class="badge">AI VIDEO GENERATOR</span>
+<div class="face" role="img" aria-label="Glowing blue Vexo AI face">
+<svg viewBox="0 0 320 320" width="100%" aria-hidden="true"><defs><radialGradient id="g" cx="38%" cy="30%"><stop offset="0" stop-color="#e0f2fe"/><stop offset=".35" stop-color="#38bdf8"/><stop offset=".75" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1e4b"/></radialGradient></defs>
+<circle class="ring" cx="160" cy="160" r="146" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 14" opacity=".8"/>
+<circle class="ring2" cx="160" cy="160" r="128" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="42 18" opacity=".65"/>
+<circle cx="160" cy="160" r="108" fill="url(#g)" stroke="#bae6fd" stroke-width="3"/>
+<ellipse cx="160" cy="178" rx="72" ry="62" fill="rgba(2,20,60,.28)"/>
+<g class="eye"><circle cx="118" cy="140" r="15" fill="#e0f2fe"/><circle cx="118" cy="140" r="7" fill="#082f6b"/></g>
+<g class="eye"><circle cx="202" cy="140" r="15" fill="#e0f2fe"/><circle cx="202" cy="140" r="7" fill="#082f6b"/></g>
+<path d="M160 152 L150 184 Q160 192 172 184" fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"/>
+<path class="wave" d="M104 216 Q132 240 160 216 T216 216" fill="none" stroke="#e0f2fe" stroke-width="7" stroke-linecap="round"/>
+<circle cx="52" cy="72" r="4" fill="#bae6fd"/><circle cx="276" cy="88" r="5" fill="#7dd3fc"/><circle cx="258" cy="252" r="4" fill="#bae6fd"/><circle cx="58" cy="244" r="3" fill="#7dd3fc"/></svg></div>
+<h1>Type a topic.<br>Vexo makes your video.</h1>
+<p class="lead">One idea. Full video. Done. Vexo AI writes the script, adds a voice, captions and music - and hands you a finished video ready to post.</p>
+<div class="prompt" id="create">
+<label for="topic">What should your video be about?</label>
+<textarea id="topic" placeholder="e.g. 5 mind-blowing facts about the deep ocean nobody told you..."></textarea>
+<div class="row"><span class="muted" id="picked">13 video types - 13 voices - Start free with 100 tokens</span><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Create My Video</a></div>
 </div>
-<section>
-<h2>How Vexo AI Works</h2>
-<div class="grid">
-<article class="card"><h3>1. Type One Idea</h3><p>Write a single idea, topic or prompt for the video you want to make.</p></article>
-<article class="card"><h3>2. Pick a Style and Voice</h3><p>Choose from 13 video types and 13 voices to match your content.</p></article>
-<article class="card"><h3>3. Get a Complete Video</h3><p>Vexo AI builds the full video for you, including voice, captions and music.</p></article>
-</div>
+<div class="row" style="justify-content:center"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Try Vexo AI Free</a><a class="btn ghost" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Download App</a></div>
 </section>
-<section>
-<h2>Frequently Asked Questions</h2>
-<details><summary>What is Vexo AI?</summary><p>Vexo AI is an AI video generator created by Daim. You type one idea and it makes a complete video with voice, captions and music - no editing timeline to learn.</p></details>
-<details><summary>Do I need to log in or pay to start?</summary><p>No login is needed to start, and you begin free with 100 tokens, so you can try your first videos right away.</p></details>
-<details><summary>What kinds of videos can I make?</summary><p>There are 13 video types to choose from, including facts, stories, horror, anime and gaming videos, so the same idea can become very different styles of content.</p></details>
-<details><summary>Does Vexo AI add voice, captions and music?</summary><p>Yes. A finished Vexo AI video includes a voiceover (choose from 13 voices), on-screen captions and music, instead of leaving you with silent clips to assemble yourself.</p></details>
-<details><summary>What should I type as my idea?</summary><p>Keep it clear and specific: name the topic, the angle and the audience, for example a surprising fact, a short story premise or a gaming moment you want explained.</p></details>
+<section aria-label="Video types"><h2>13 Video Types</h2><p class="sub">Pick a style and Vexo shapes the script, visuals, voice and captions around it.</p>
+<div class="chips" id="chips">
+<button class="chip on">Facts</button><button class="chip">Story</button><button class="chip">Horror</button><button class="chip">Anime</button><button class="chip">Gaming</button><button class="chip">Motivation</button><button class="chip">History</button><button class="chip">Science</button><button class="chip">News</button><button class="chip">Comedy</button><button class="chip">Business</button><button class="chip">Sports</button><button class="chip">Mystery</button>
+</div></section>
+<section><h2>How Vexo Works</h2><p class="sub">From a single sentence to a post-ready video in three steps.</p><div class="grid">
+<article class="card"><div class="icon">1</div><h3>Type One Topic</h3><p>Write a single idea, topic or prompt for the video you want to make.</p></article>
+<article class="card"><div class="icon">2</div><h3>Pick a Type and Voice</h3><p>Choose from 13 video types and 13 voices to match your content and audience.</p></article>
+<article class="card"><div class="icon">3</div><h3>Get a Complete Video</h3><p>Vexo builds the full video for you - script, voice, captions and music included.</p></article>
+</div></section>
+<section id="voices"><h2>13 Voices</h2><p class="sub">A voice for every mood - calm narration, hype energy, deep documentary and more.</p><div class="grid voices">
+<article class="card voice"><div class="avatar">A</div><h3>Aria</h3><span class="tag">Warm - Female</span><p>Friendly everyday narration.</p></article>
+<article class="card voice"><div class="avatar">N</div><h3>Nova</h3><span class="tag">Bright - Female</span><p>Energetic and upbeat.</p></article>
+<article class="card voice"><div class="avatar">A</div><h3>Atlas</h3><span class="tag">Deep - Male</span><p>Documentary authority.</p></article>
+<article class="card voice"><div class="avatar">E</div><h3>Echo</h3><span class="tag">Calm - Neutral</span><p>Soft, relaxed delivery.</p></article>
+<article class="card voice"><div class="avatar">L</div><h3>Luna</h3><span class="tag">Soft - Female</span><p>Gentle storytelling.</p></article>
+<article class="card voice"><div class="avatar">O</div><h3>Orion</h3><span class="tag">Bold - Male</span><p>Trailer-style power.</p></article>
+<article class="card voice"><div class="avatar">V</div><h3>Vega</h3><span class="tag">Crisp - Female</span><p>Newsreader clarity.</p></article>
+<article class="card voice"><div class="avatar">K</div><h3>Kai</h3><span class="tag">Young - Male</span><p>Gaming and shorts energy.</p></article>
+<article class="card voice"><div class="avatar">Z</div><h3>Zara</h3><span class="tag">Expressive - Female</span><p>Drama and emotion.</p></article>
+<article class="card voice"><div class="avatar">M</div><h3>Milo</h3><span class="tag">Friendly - Male</span><p>Conversational and fun.</p></article>
+<article class="card voice"><div class="avatar">I</div><h3>Ivy</h3><span class="tag">Elegant - Female</span><p>Premium, polished tone.</p></article>
+<article class="card voice"><div class="avatar">R</div><h3>Rex</h3><span class="tag">Gravel - Male</span><p>Horror and mystery chills.</p></article>
+<article class="card voice"><div class="avatar">S</div><h3>Sage</h3><span class="tag">Wise - Neutral</span><p>Motivation and wisdom.</p></article>
+</div><p style="text-align:center;margin-top:28px"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Hear the Voices in the App</a></p></section>
+<section id="library"><h2>Your Library</h2><p class="sub">Every video you create, saved in one place - ready to download, repost or remix.</p><div class="grid">
+<article class="card"><h3>All Your Videos</h3><p>Browse everything you have generated, with titles, types and voices at a glance.</p></article>
+<article class="card"><h3>Download Anytime</h3><p>Save finished videos to your device and post them anywhere you like.</p></article>
+<article class="card"><h3>Remix and Reuse</h3><p>Turn a winning topic into a series with a new angle, type or voice.</p></article></div></section>
+<section id="autopost"><h2>AutoPost</h2><p class="sub">Create once, post everywhere - on schedule, without lifting a finger.</p><div class="grid">
+<article class="card"><h3>Schedule Ahead</h3><p>Queue videos and let Vexo publish them at the times you choose.</p></article>
+<article class="card"><h3>Stay Consistent</h3><p>Daily content keeps your channel growing, even on your busiest days.</p></article>
+<article class="card"><h3>Grow Faster</h3><p>More posts, more reach - powered by videos made in minutes.</p></article></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Set Up AutoPost</a></p></section>
+<section id="api"><h2>Vexo API</h2><p class="sub">Build Vexo video generation into your own app, bot or workflow.</p><div class="grid">
+<article class="card"><h3>Simple Integration</h3><p>Send a topic, type and voice - get a finished video back.</p></article>
+<article class="card"><h3>Fast Generation</h3><p>The same engine that powers the Vexo app, ready for your product.</p></article>
+<article class="card"><h3>Token Based</h3><p>API usage draws from the same token balance as the app.</p></article></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Get API Access</a></p></section>
+<section id="ai-face"><h2>AI Face</h2><p class="sub">Meet the glowing blue face of Vexo - your on-screen presenter for talking-head style videos.</p><div class="grid">
+<article class="card"><h3>A Presenter, Instantly</h3><p>No camera, no filming - the AI Face presents your script for you.</p></article>
+<article class="card"><h3>Expressive and Alive</h3><p>Animated expressions and lip movement matched to the voice.</p></article>
+<article class="card"><h3>Your Brand Character</h3><p>A recognizable face viewers remember across every video.</p></article></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Try AI Face</a></p></section>
+<section id="credits"><h2>Tokens and Pricing</h2><p class="sub">Start free with 100 tokens. Top up whenever you need more - tokens power every video, voice and AI Face render.</p><div class="grid">
+<article class="card"><h3>Free</h3><p class="price">100 <span>tokens</span></p><ul><li>Free starter tokens</li><li>No login needed to start</li><li>All 13 video types</li><li>All 13 voices</li></ul><a class="btn ghost" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Start Free</a></article>
+<article class="card pop"><span class="tag">MOST POPULAR</span><h3>Creator</h3><p class="price">500 <span>tokens</span></p><ul><li>For regular creators</li><li>Library downloads</li><li>AutoPost scheduling</li><li>AI Face videos</li></ul><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Get Creator Tokens</a></article>
+<article class="card"><h3>Pro</h3><p class="price">1,500 <span>tokens</span></p><ul><li>For daily posting</li><li>Priority generation</li><li>API access</li><li>Best value per token</li></ul><a class="btn ghost" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Get Pro Tokens</a></article>
+<article class="card"><h3>Studio</h3><p class="price">5,000 <span>tokens</span></p><ul><li>For teams and channels at scale</li><li>Bulk AutoPost queues</li><li>Full API usage</li><li>Maximum tokens per pack</li></ul><a class="btn ghost" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Get Studio Tokens</a></article>
+</div><p class="sub" style="margin-top:22px">Current pack prices are shown in the app at checkout before you pay.</p></section>
+<section id="billing"><h2>Billing</h2><p class="sub">Simple, transparent billing inside the Vexo app.</p><div class="grid">
+<article class="card"><h3>See Before You Pay</h3><p>Token pack prices are shown clearly in the app before checkout.</p></article>
+<article class="card"><h3>Balance Always Visible</h3><p>Your token balance and usage history live in your account.</p></article>
+<article class="card"><h3>Secure Checkout</h3><p>Payments are completed through the app secure billing flow.</p></article></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Open Billing in the App</a></p></section>
+<section id="faq"><h2>Frequently Asked Questions</h2><p class="sub">Everything you need to know about Vexo AI.</p>
+<details><summary>What is Vexo AI?</summary><p>Vexo AI is an AI video generator created by Daim. Type a topic and Vexo makes a complete video with voice, captions and music.</p></details>
+<details><summary>Do I need to log in or pay to start?</summary><p>No login is needed to start, and you start free with 100 tokens.</p></details>
+<details><summary>What kinds of videos can I make?</summary><p>There are 13 video types - facts, stories, horror, anime, gaming, motivation, history, science, news, comedy, business, sports and mystery - with 13 voices to match.</p></details>
+<details><summary>Does Vexo AI add voice, captions and music?</summary><p>Yes. A finished Vexo video includes voiceover, captions and music, ready to post.</p></details>
+<details><summary>What are tokens?</summary><p>Tokens are Vexo credits. Generating videos uses tokens, and you can top up with token packs in the app billing section.</p></details>
+<details><summary>What is AutoPost?</summary><p>AutoPost schedules your finished videos and publishes them automatically at the times you choose.</p></details>
+<details><summary>What is AI Face?</summary><p>AI Face is Vexo glowing blue animated presenter that can front your videos - no camera needed.</p></details>
 <details><summary>Who created Vexo AI?</summary><p>Vexo AI was created by Daim.</p></details>
 </section>
-<footer>Created by Daim</footer>
+<div class="cta"><h2>Your next video is one topic away.</h2><p class="sub">Download the Vexo app and create your first video free with 100 tokens.</p><a class="btn" href="https://muse.ai/s/jarvis-wg7gw62ixxwxc/rWHWQ-CSruuifzQ3tJddmh6D7y0azkl6Zw3bWPA9kYc">Download App - Start Free</a></div>
 </main>
+<footer><div class="wrap"><p><strong style="color:#fff">VEXO<span style="color:#38bdf8">AI</span></strong> - Type a topic. Vexo makes your video.</p><p>Created by Daim - <a href="#home">Home</a> - <a href="#create">Create</a> - <a href="#voices">Voices</a> - <a href="#billing">Billing</a> - <a href="#faq">FAQ</a></p></div></footer>
+<script>
+var s=document.querySelector('.stars');for(var i=0;i<90;i++){var d=document.createElement('i');d.style.left=Math.random()*100+'%';d.style.top=Math.random()*100+'%';d.style.animationDelay=(Math.random()*3)+'s';s.appendChild(d)}
+document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');document.getElementById('picked').textContent='Selected type: '+c.textContent.trim()+' - 13 voices - Start free with 100 tokens';document.getElementById('topic').focus()})});
+</script>
 </body>
 </html>
