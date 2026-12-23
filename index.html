@@ -8,7 +8,7 @@
 <meta name="keywords" content="Vexo AI, AI video generator, text to video AI, AI video maker, free AI video generator, AI voiceover, AI captions, AutoPost, AI Face, AI chat">
 <meta name="author" content="Daim">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#040914">
+<meta name="theme-color" content="#040914"><meta http-equiv="Cache-Control" content="public, max-age=3600"><meta http-equiv="Expires" content="3600"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://vexoai.dpdns.org/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Vexo AI">
 <meta property="og:title" content="Vexo AI - AI Video Generator">
@@ -69,7 +69,7 @@ progress{width:min(520px,90%);height:14px;accent-color:#0ea5e9}.status{text-alig
 code{word-break:break-all;color:#7dd3fc}.cta{position:relative;text-align:center;background:linear-gradient(150deg,rgba(37,99,235,.32),rgba(124,58,237,.2),rgba(8,145,178,.24));border:1px solid rgba(56,189,248,.4);border-radius:32px;padding:76px 30px;margin:80px 0;overflow:hidden}
 footer{border-top:1px solid #1e293b;padding:64px 0 44px;color:#64748b;margin-top:80px}.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}.fgrid h4{color:#fff;margin:0 0 16px}.fgrid a{display:block;padding:5px 0;color:#64748b}.fgrid a:hover{color:#7dd3fc}
 @media(max-width:1180px){.links{display:none}.heroGrid{grid-template-columns:1fr;gap:70px}.lead{max-width:680px}}
-@media(max-width:760px){h1{font-size:48px}h2{font-size:36px}section{padding:54px 0}.strip{grid-template-columns:1fr}.strip div+div{border-left:0;border-top:1px solid #1e293b}.note.n2{left:0}.fgrid{grid-template-columns:1fr 1fr}}
+section{content-visibility:auto;contain-intrinsic-size:auto 720px}.hero{content-visibility:visible}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:760px){.note,.bface,.orb,.ring,.ring2,.eye,.wave,.skel,h1 .grad{animation:none!important}body::after{display:none}header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(4,9,20,.96)}.browser,.card,.btn{box-shadow:none}}@media(max-width:760px){h1{font-size:48px}h2{font-size:36px}section{padding:54px 0}.strip{grid-template-columns:1fr}.strip div+div{border-left:0;border-top:1px solid #1e293b}.note.n2{left:0}.fgrid{grid-template-columns:1fr 1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Vexo AI","url":"https://vexoai.dpdns.org/","applicationCategory":"MultimediaApplication","author":{"@type":"Person","name":"Daim"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Guests get 100 free tokens plus 1 every 2 days"}}</script>
 </head>
@@ -191,7 +191,7 @@ var TYPES=['Facts','Story','Horror','Anime','Gaming','Motivation','History','Sci
 var VOICES=[['Aria','Warm',1.1,1],['Nova','Bright',1.3,1.05],['Atlas','Deep',0.6,0.9],['Echo','Calm',0.9,0.85],['Luna','Soft',1.2,0.9],['Orion','Bold',0.7,0.95],['Vega','Crisp',1.05,1.1],['Kai','Young',1.15,1.15],['Zara','Expressive',1.35,1],['Milo','Friendly',1,1.05],['Ivy','Elegant',1.15,0.88],['Rex','Gravel',0.5,0.82],['Sage','Wise',0.8,0.85]];
 var COST={6:5,30:20,60:30},selType='Facts';
 function $(id){return document.getElementById(id)}
-addEventListener('scroll',function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$('progress').style.width=(p*100)+'%'},{passive:true});
+var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){var h=document.documentElement;$('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';ticking=false})}},{passive:true});
 function getTokens(){var t=localStorage.getItem('vexo_tokens'),last=+localStorage.getItem('vexo_last_grant')||0,now=Date.now();if(t===null){t=100;localStorage.setItem('vexo_last_grant',now)}else{t=+t;var grant=Math.floor((now-last)/(2*24*3600*1000));if(grant>0&&last){t+=grant;localStorage.setItem('vexo_last_grant',last+grant*2*24*3600*1000)}}localStorage.setItem('vexo_tokens',t);return t}
 function setTokens(t){localStorage.setItem('vexo_tokens',t);showBalance()}
 function showBalance(){var t=getTokens();document.querySelectorAll('.balance').forEach(function(e){e.textContent=t})}
@@ -226,7 +226,7 @@ function idbAll(){return idb().then(function(db){return new Promise(function(res
 function idbDel(id){return idb().then(function(db){db.transaction('videos','readwrite').objectStore('videos').delete(id)})}
 function renderLib(){idbAll().then(function(vids){vids.sort(function(a,b){return b.at-a.at});$('libGrid').innerHTML='';$('libEmpty').style.display=vids.length?'none':'block';
 vids.forEach(function(v){var url=URL.createObjectURL(v.blob),c=document.createElement('article');c.className='card';
-c.innerHTML='<video controls playsinline src="'+url+'"></video><h3></h3><p class="muted"></p><div class="row"><a class="btn small" download="vexo-video.webm" href="'+url+'">Download WebM</a><button class="btn small ghost" type="button">Delete</button></div>';
+c.innerHTML='<video controls playsinline preload="none" src="'+url+'"></video><h3></h3><p class="muted"></p><div class="row"><a class="btn small" download="vexo-video.webm" href="'+url+'">Download WebM</a><button class="btn small ghost" type="button">Delete</button></div>';
 c.querySelector('h3').textContent=v.title;c.querySelector('p').textContent=v.type+' - '+v.duration+'s - '+v.voice+' - '+new Date(v.at).toLocaleString();
 c.querySelector('button').onclick=function(){idbDel(v.id).then(renderLib)};$('libGrid').appendChild(c)})})}
 var busy=false;
@@ -273,7 +273,7 @@ function showKey(){var k=localStorage.getItem('vexo_api_key');$('apiKey').textCo
 $('apiGen').onclick=function(){var a=new Uint8Array(24);crypto.getRandomValues(a);var k='vexo_'+Array.from(a).map(function(x){return x.toString(16).padStart(2,'0')}).join('');localStorage.setItem('vexo_api_key',k);showKey()};
 $('apiCopy').onclick=function(){var k=localStorage.getItem('vexo_api_key');if(k&&navigator.clipboard)navigator.clipboard.writeText(k)};
 $('apiRevoke').onclick=function(){localStorage.removeItem('vexo_api_key');showKey()};
-showBalance();renderLib();renderQueue();showKey();drawScene('Type a topic. Vexo makes your video.','Facts','Your video preview will appear here.',0,1,0,0);
+showBalance();var idle=window.requestIdleCallback||function(f){setTimeout(f,200)};idle(function(){renderQueue();showKey()});var libDone=false;function lazyLib(){if(!libDone){libDone=true;renderLib()}}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lazyLib();io.disconnect()}})},{rootMargin:'800px'});io.observe($('library'))}else lazyLib();idle(function(){drawScene('Type a topic. Vexo makes your video.','Facts','Your video preview will appear here.',0,1,0,0)});
 </script>
 </body>
 </html>
