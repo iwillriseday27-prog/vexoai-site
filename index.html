@@ -20,29 +20,33 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#eaf4ff;background:#020817;overflow-x:hidden}
 a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
-.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 560px at 50% -8%,#1d4ed8 0,#0a2a63 38%,#020817 72%)}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(1000px 600px at 50% -8%,#1d4ed8 0,#0a2a63 38%,#020817 74%)}
 .stars{position:fixed;inset:0;z-index:-1;pointer-events:none}.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#bae6fd;box-shadow:0 0 10px #38bdf8;animation:tw 2.8s ease-in-out infinite alternate}
 @keyframes tw{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(2,10,32,.82);border-bottom:1px solid rgba(125,211,252,.22)}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(2,10,32,.85);border-bottom:1px solid rgba(125,211,252,.22)}
 nav{display:flex;align-items:center;gap:14px;padding:14px 0}.logo{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:900;margin-right:auto}.logo b{color:#38bdf8}.orb{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0f2fe,#38bdf8 35%,#1d4ed8 75%);box-shadow:0 0 26px #0ea5e9;animation:pulse 2.6s infinite}
 @keyframes pulse{50%{box-shadow:0 0 46px #38bdf8}}
 .links{display:flex;gap:3px;flex-wrap:wrap}.links a{padding:8px 10px;border-radius:999px;color:#bfdbfe;font-weight:650;font-size:14px}.links a:hover{background:rgba(56,189,248,.16);color:#fff}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:linear-gradient(90deg,#2563eb,#06b6d4);color:#fff;font-weight:850;box-shadow:0 12px 38px rgba(14,165,233,.45);border:1px solid rgba(186,230,253,.55);cursor:pointer;font:inherit;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}.btn.small{padding:10px 18px}.btn.ghost{background:rgba(14,60,130,.45);box-shadow:none}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
-.hero{text-align:center;padding:56px 0 24px}.badge{display:inline-block;padding:8px 17px;border:1px solid rgba(125,211,252,.6);border-radius:999px;background:rgba(37,99,235,.2);color:#bae6fd;letter-spacing:2px;font-size:13px;font-weight:800}
-.face{width:min(300px,76vw);margin:22px auto 4px;animation:float 4.5s ease-in-out infinite;filter:drop-shadow(0 0 34px rgba(56,189,248,.75))}
+.hero{text-align:center;padding:72px 0 20px}.badge{display:inline-block;padding:9px 19px;border:1px solid rgba(125,211,252,.65);border-radius:999px;background:rgba(37,99,235,.22);color:#bae6fd;letter-spacing:2.5px;font-size:13px;font-weight:850}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee;margin-right:8px;animation:pulse 1.6s infinite}
+.face{width:min(280px,72vw);margin:24px auto 2px;animation:float 4.5s ease-in-out infinite;filter:drop-shadow(0 0 34px rgba(56,189,248,.75))}
 @keyframes float{50%{transform:translateY(-14px)}}
 .ring{transform-origin:center;animation:spin 18s linear infinite}.ring2{transform-origin:center;animation:spin 26s linear infinite reverse}@keyframes spin{to{transform:rotate(360deg)}}
 .eye{transform-origin:center;animation:blink 4.2s infinite}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
 .wave{stroke-dasharray:8 7;animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-30}}
-h1{font-size:clamp(40px,7vw,74px);line-height:1.03;margin:16px auto;max-width:950px;background:linear-gradient(92deg,#fff,#93c5fd 45%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(18px,2.6vw,25px);line-height:1.55;color:#c7dcff;max-width:820px;margin:0 auto}
-.panel{max-width:900px;margin:34px auto;background:rgba(6,28,72,.8);border:1px solid rgba(125,211,252,.45);border-radius:26px;padding:22px;box-shadow:0 24px 70px rgba(0,0,0,.45);text-align:left}
+h1{font-size:clamp(44px,8vw,86px);line-height:1.02;letter-spacing:-1px;margin:20px auto;max-width:980px;background:linear-gradient(92deg,#fff,#93c5fd 45%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.6vw,25px);line-height:1.6;color:#c7dcff;max-width:840px;margin:0 auto}
+.stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:34px auto 6px}.stat{min-width:150px;padding:18px 22px;border-radius:20px;background:rgba(8,34,84,.66);border:1px solid rgba(125,211,252,.3)}.stat b{display:block;font-size:32px;color:#fff}.stat span{color:#93b8ea;font-weight:700;font-size:14px}
+.eyebrow{text-align:center;color:#38bdf8;letter-spacing:3px;font-weight:900;font-size:13px;margin:0 0 12px}
+.panel{max-width:900px;margin:34px auto;background:rgba(6,28,72,.82);border:1px solid rgba(125,211,252,.45);border-radius:26px;padding:22px;box-shadow:0 24px 70px rgba(0,0,0,.45);text-align:left}
 label{font-weight:800;color:#bae6fd;display:block;margin:14px 0 7px}
 textarea,input,select{width:100%;border-radius:14px;border:1px solid rgba(125,211,252,.35);background:rgba(2,12,36,.88);color:#fff;padding:14px;font:inherit;outline:none}textarea{min-height:86px;resize:vertical}textarea:focus,input:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 4px rgba(56,189,248,.18)}
 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.muted{color:#93b8ea;line-height:1.6}.balance{font-weight:900;color:#7dd3fc}
-section{padding:58px 0 8px}h2{font-size:clamp(29px,4.5vw,44px);text-align:center;margin:0 0 12px}.sub{text-align:center;color:#a9c8f5;max-width:780px;margin:0 auto 30px;line-height:1.65;font-size:18px}
+section{padding:66px 0 10px}h2{font-size:clamp(31px,5vw,50px);letter-spacing:-.5px;text-align:center;margin:0 0 14px}.sub{text-align:center;color:#a9c8f5;max-width:800px;margin:0 auto 34px;line-height:1.7;font-size:18px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px auto}.chip{cursor:pointer;border:1px solid rgba(125,211,252,.45);background:rgba(10,42,96,.72);color:#dbeafe;padding:11px 18px;border-radius:999px;font:inherit;font-weight:750}.chip:hover,.chip.on{background:linear-gradient(90deg,#2563eb,#0891b2);color:#fff;box-shadow:0 8px 28px rgba(14,165,233,.45)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:linear-gradient(160deg,rgba(17,55,120,.78),rgba(5,22,56,.85));border:1px solid rgba(125,211,252,.28);border-radius:22px;padding:24px;box-shadow:0 18px 44px rgba(0,0,0,.32)}.card h3{margin:0 0 10px;font-size:21px}.card p,.card li{color:#c7dcff;line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,rgba(17,55,120,.78),rgba(5,22,56,.88));border:1px solid rgba(125,211,252,.28);border-radius:24px;padding:28px;box-shadow:0 18px 44px rgba(0,0,0,.32);transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(125,211,252,.6)}.card h3{margin:0 0 10px;font-size:22px}.card p,.card li{color:#c7dcff;line-height:1.68}
+.num{font-size:15px;font-weight:950;letter-spacing:2px;color:#38bdf8;margin-bottom:16px}.big{font-size:44px;font-weight:950;color:#fff;line-height:1}.sys{display:flex;justify-content:space-between;align-items:center;gap:12px}.live{color:#22d3ee;font-weight:900;letter-spacing:1.5px;font-size:13px}
 .voices{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.voice{text-align:center}.avatar{width:62px;height:62px;margin:0 auto 13px;border-radius:50%;display:grid;place-items:center;font-size:27px;font-weight:900;background:radial-gradient(circle at 32% 28%,#7dd3fc,#2563eb 62%,#172554);box-shadow:0 0 28px rgba(56,189,248,.65)}.tag{display:inline-block;padding:4px 11px;border-radius:999px;background:rgba(56,189,248,.16);color:#7dd3fc;font-size:13px;font-weight:750}
 .price{font-size:40px;font-weight:950;color:#fff}.price span{font-size:15px;color:#93b8ea}.pop{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,.35),0 22px 60px rgba(14,165,233,.3)}
 ul{padding-left:20px}details{background:rgba(8,34,84,.72);border:1px solid rgba(125,211,252,.28);border-radius:16px;padding:18px 22px;margin:12px auto;max-width:880px}summary{cursor:pointer;font-weight:800;font-size:18px}details p{color:#c7dcff;line-height:1.65}
@@ -50,8 +54,8 @@ ul{padding-left:20px}details{background:rgba(8,34,84,.72);border:1px solid rgba(
 progress{width:min(520px,90%);height:14px;accent-color:#0ea5e9}.status{text-align:center;font-weight:750;color:#bae6fd;min-height:26px}
 .lib video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#000}.item{display:flex;gap:10px;justify-content:space-between;align-items:center;background:rgba(8,34,84,.7);border:1px solid rgba(125,211,252,.25);border-radius:14px;padding:13px 16px;margin:10px 0}
 .chatbox{max-height:340px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:6px}.msg{max-width:82%;padding:12px 16px;border-radius:18px;line-height:1.55}.msg.me{align-self:flex-end;background:linear-gradient(90deg,#2563eb,#0891b2)}.msg.ai{align-self:flex-start;background:rgba(14,60,130,.65);border:1px solid rgba(125,211,252,.3)}
-code{word-break:break-all;color:#7dd3fc}.cta{text-align:center;background:linear-gradient(145deg,rgba(29,78,216,.55),rgba(8,47,110,.65));border:1px solid rgba(125,211,252,.45);border-radius:30px;padding:48px 24px;margin:58px 0}
-footer{border-top:1px solid rgba(125,211,252,.2);padding:32px 0 44px;color:#93b8ea;text-align:center;margin-top:50px}
+code{word-break:break-all;color:#7dd3fc}.cta{text-align:center;background:linear-gradient(145deg,rgba(29,78,216,.6),rgba(8,47,110,.7));border:1px solid rgba(125,211,252,.5);border-radius:32px;padding:60px 26px;margin:66px 0;box-shadow:0 30px 80px rgba(14,165,233,.28)}
+footer{border-top:1px solid rgba(125,211,252,.2);padding:36px 0 48px;color:#93b8ea;text-align:center;margin-top:54px}
 @media(max-width:1020px){.links{display:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Vexo AI","url":"https://vexoai.dpdns.org/","applicationCategory":"MultimediaApplication","author":{"@type":"Person","name":"Daim"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Guests get 100 free tokens plus 1 every 2 days"}}</script>
@@ -65,10 +69,12 @@ footer{border-top:1px solid rgba(125,211,252,.2);padding:32px 0 44px;color:#93b8
 </nav></div></header>
 <main class="wrap">
 <section class="hero" id="home">
-<span class="badge">STANDALONE AI VIDEO GENERATOR</span>
+<span class="badge"><span class="dot"></span>VEXO AI STUDIO - LIVE IN YOUR BROWSER</span>
 <div class="face" role="img" aria-label="Glowing blue Vexo AI face"><svg viewBox="0 0 320 320" width="100%" aria-hidden="true"><defs><radialGradient id="g" cx="38%" cy="30%"><stop offset="0" stop-color="#e0f2fe"/><stop offset=".35" stop-color="#38bdf8"/><stop offset=".75" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1e4b"/></radialGradient></defs><circle class="ring" cx="160" cy="160" r="146" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 14" opacity=".8"/><circle class="ring2" cx="160" cy="160" r="128" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="42 18" opacity=".65"/><circle cx="160" cy="160" r="108" fill="url(#g)" stroke="#bae6fd" stroke-width="3"/><g class="eye"><circle cx="118" cy="140" r="15" fill="#e0f2fe"/><circle cx="118" cy="140" r="7" fill="#082f6b"/></g><g class="eye"><circle cx="202" cy="140" r="15" fill="#e0f2fe"/><circle cx="202" cy="140" r="7" fill="#082f6b"/></g><path d="M160 152 L150 184 Q160 192 172 184" fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"/><path class="wave" d="M104 216 Q132 240 160 216 T216 216" fill="none" stroke="#e0f2fe" stroke-width="7" stroke-linecap="round"/></svg></div>
 <h1>Type a topic.<br>Vexo makes your video.</h1>
-<p class="lead">Everything works right here on vexoai.dpdns.org - animated scenes, captions, voice and music generated in your browser, then download your video as WebM.</p>
+<p class="lead">A complete AI video studio on one page. Script, animated scenes, captions, voice and music - generated here, downloaded by you, ready to post anywhere.</p>
+<p style="margin:30px 0 4px"><a class="btn" href="#create">Start Creating Free</a> <a class="btn ghost" href="#example">See a Live Example</a></p>
+<div class="stats"><div class="stat"><b>13</b><span>Video types</span></div><div class="stat"><b>13</b><span>Voice styles</span></div><div class="stat"><b>100</b><span>Free guest tokens</span></div><div class="stat"><b>6s</b><span>Fastest video</span></div></div>
 <div class="panel" id="create">
 <label for="topic">What should your video be about?</label>
 <textarea id="topic" placeholder="e.g. 5 mind-blowing facts about the deep ocean">5 mind-blowing facts about the deep ocean</textarea>
@@ -79,29 +85,69 @@ footer{border-top:1px solid rgba(125,211,252,.2);padding:32px 0 44px;color:#93b8
 <p class="status" id="status">Ready. Pick a type, duration and voice, then create.</p>
 <div id="stage"><canvas id="canvas" width="540" height="960"></canvas><p><progress id="prog" value="0" max="100"></progress></p><p id="dlWrap"></p></div>
 </div></section>
-<section id="voices"><h2>13 Voices</h2><p class="sub">Preview every voice style - speech is generated by your browser.</p><div class="grid voices" id="voiceGrid"></div></section>
-<section id="library"><h2>Your Library</h2><p class="sub">Videos you create are saved in this browser (IndexedDB) - play or download them anytime.</p><div class="grid lib" id="libGrid"></div><p class="status" id="libEmpty">No videos yet. Create your first video above.</p></section>
-<section id="chat"><h2>AI Chat</h2><p class="sub">Ask Vexo for video ideas, hooks, titles and help using the app.</p><div class="panel"><div class="chatbox" id="chatBox"><div class="msg ai">Hi, I am Vexo. Ask me for a video idea, a hook, or how tokens work.</div></div><div class="row" style="margin-top:14px"><input id="chatInput" placeholder="Ask Vexo anything..." style="flex:1;min-width:220px"><button class="btn" id="chatSend" type="button">Send</button></div></div></section>
-<section id="autopost"><h2>AutoPost Queue</h2><p class="sub">Plan your posts locally - add a title, platform and time to your queue.</p><div class="panel"><div class="cols"><div><label for="apTitle">Video title</label><input id="apTitle" placeholder="My new video"></div><div><label for="apPlatform">Platform</label><select id="apPlatform"><option>YouTube Shorts</option><option>TikTok</option><option>Instagram Reels</option><option>Facebook</option><option>X</option></select></div><div><label for="apTime">Date and time</label><input id="apTime" type="datetime-local"></div></div><p><button class="btn" id="apAdd" type="button">Add to AutoPost Queue</button></p><div id="apList"></div></div></section>
-<section id="api"><h2>Vexo API</h2><p class="sub">Generate a local API key for your Vexo workspace. Keys are stored only in this browser until the hosted API launches.</p><div class="panel"><p class="muted">Your API key:</p><p><code id="apiKey">No key generated yet.</code></p><div class="row"><span><button class="btn" id="apiGen" type="button">Generate API Key</button> <button class="btn ghost" id="apiCopy" type="button">Copy</button> <button class="btn ghost" id="apiRevoke" type="button">Revoke</button></span><span class="muted">Endpoint: POST /api/v1/videos (coming soon)</span></div></div></section>
-<section id="ai-face"><h2>AI Face</h2><p class="sub">The glowing blue Vexo face presents every video you create here - animated live on the video canvas, no camera needed.</p><div class="grid"><article class="card"><h3>A Presenter, Instantly</h3><p>No filming - the AI Face fronts your script in every scene.</p></article><article class="card"><h3>Expressive and Alive</h3><p>Blinking eyes, a glowing ring and a moving voice wave, animated in real time.</p></article><article class="card"><h3>Your Brand Character</h3><p>One recognizable face across all your videos.</p></article></div></section>
-<section id="credits"><h2>Credits and Token Pricing</h2><p class="sub">By Daim's rules: guests get 100 free tokens plus 1 token every 2 days. Your balance is saved in this browser.</p><div class="grid">
+<section id="system"><p class="eyebrow">LIVE SYSTEM</p><h2>Everything running, right now</h2><p class="sub">No installs, no waiting rooms. The whole studio below is live on this page.</p><div class="grid">
+<article class="card"><div class="sys"><span class="live">● LIVE</span><span class="tag">Engine</span></div><h3 style="margin-top:16px">Video Engine</h3><p>Animated canvas scenes with captions and music, recorded to WebM in your browser.</p></article>
+<article class="card"><div class="sys"><span class="live">● LIVE</span><span class="tag">Wallet</span></div><h3 style="margin-top:16px">Token Balance</h3><p class="big"><span class="balance">100</span></p><p>Guest tokens available now. +1 every 2 days, saved locally.</p></article>
+<article class="card"><div class="sys"><span class="live">● LIVE</span><span class="tag">Voices</span></div><h3 style="margin-top:16px">13 Voice Styles</h3><p>Preview and narrate with browser speech, tuned per character.</p></article>
+<article class="card"><div class="sys"><span class="live">● LIVE</span><span class="tag">Library</span></div><h3 style="margin-top:16px">Your Library</h3><p>Finished videos are stored on this device, ready to play or download.</p></article></div></section>
+<section id="divisions"><p class="eyebrow">TWO WAYS TO USE VEXO</p><h2>One studio, two divisions</h2><p class="sub">Whether you post for an audience or promote a business, Vexo is built for the way you work.</p><div class="grid2">
+<article class="card pop"><div class="num">DIVISION 01</div><h3>For Creators</h3><p>Shorts, reels and TikToks on a daily rhythm - facts, stories, horror, gaming, motivation and more, with a voice and face your audience remembers.</p><ul><li>13 types, 13 voices, AI Face presenter</li><li>AutoPost queue for consistent posting</li><li>Start free with 100 guest tokens</li></ul><a class="btn" href="#create">Create as a Creator</a></article>
+<article class="card"><div class="num">DIVISION 02</div><h3>For Businesses</h3><p>Product explainers, offers, announcements and ads - produced in minutes instead of shoot days, with API access for your own workflows.</p><ul><li>Business, news and explainer formats</li><li>API keys for integration</li><li>Creator and Studio token plans</li></ul><a class="btn ghost" href="#billing">See Business Plans</a></article></div></section>
+<section id="services"><p class="eyebrow">SERVICES</p><h2>What Vexo does for you</h2><p class="sub">Six working services, one page, zero setup.</p><div class="grid">
+<article class="card"><div class="num">01</div><h3>Video Creation</h3><p>Topic in, finished vertical video out - script, scenes, captions and music included.</p></article>
+<article class="card"><div class="num">02</div><h3>AI Voices</h3><p>Thirteen distinct voice styles, from deep documentary to bright and energetic.</p></article>
+<article class="card"><div class="num">03</div><h3>AI Face</h3><p>The glowing blue presenter fronts every video - no camera, no filming.</p></article>
+<article class="card"><div class="num">04</div><h3>AI Chat</h3><p>Ideas, hooks, titles and guidance from the built-in Vexo assistant.</p></article>
+<article class="card"><div class="num">05</div><h3>AutoPost</h3><p>Queue titles, platforms and times so your posting never misses a beat.</p></article>
+<article class="card"><div class="num">06</div><h3>API Access</h3><p>Generate a key and build Vexo generation into your own product.</p></article></div></section>
+<section id="example"><p class="eyebrow">LIVE EXAMPLE</p><h2>Watch one idea become a video</h2><p class="sub">This is the exact flow the Create studio above runs - try it with the example topic.</p><div class="grid">
+<article class="card"><div class="num">STEP 1</div><h3>Type the topic</h3><p>"5 mind-blowing facts about the deep ocean" - one sentence is enough.</p></article>
+<article class="card"><div class="num">STEP 2</div><h3>Pick type, length, voice</h3><p>Facts, 6 seconds, Aria. Cost: 5 tokens from your guest balance.</p></article>
+<article class="card"><div class="num">STEP 3</div><h3>Scenes animate live</h3><p>The AI Face presents each caption scene with music, in real time.</p></article>
+<article class="card"><div class="num">STEP 4</div><h3>Download and post</h3><p>Save the WebM, find it in your Library, and queue it in AutoPost.</p></article></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="#create">Run This Example Free</a></p></section>
+<section id="value"><p class="eyebrow">BUSINESS VALUE</p><h2>Why teams switch to Vexo</h2><p class="sub">Content is the bottleneck. Vexo removes it.</p><div class="grid">
+<article class="card"><p class="big">Minutes</p><h3>Not shoot days</h3><p>From idea to post-ready video in a single sitting, on any device.</p></article>
+<article class="card"><p class="big">5 tokens</p><h3>To start a video</h3><p>A 6-second clip costs 5 tokens - and guests start with 100 free.</p></article>
+<article class="card"><p class="big">Daily</p><h3>Consistent output</h3><p>AutoPost planning keeps channels active even on your busiest days.</p></article>
+<article class="card"><p class="big">1 page</p><h3>Whole workflow</h3><p>Create, voice, library, chat, queue, API and billing - together.</p></article></div></section>
+<section id="how"><p class="eyebrow">HOW WE WORK</p><h2>Five steps, start to post</h2><p class="sub">A simple process designed to keep you publishing.</p><div class="grid">
+<article class="card"><div class="num">01</div><h3>Discover</h3><p>Find the angle with AI Chat - ideas, hooks and titles in seconds.</p></article>
+<article class="card"><div class="num">02</div><h3>Create</h3><p>Type the topic, choose type, duration and voice in the studio.</p></article>
+<article class="card"><div class="num">03</div><h3>Generate</h3><p>Scenes, captions, voice and music render live on the canvas.</p></article>
+<article class="card"><div class="num">04</div><h3>Download</h3><p>Save the WebM and keep every video in your Library.</p></article>
+<article class="card"><div class="num">05</div><h3>Publish</h3><p>Queue it in AutoPost and post on schedule, everywhere.</p></article></div></section>
+<section id="usecases"><p class="eyebrow">USE CASES</p><h2>Made for every kind of channel</h2><p class="sub">If it fits in a feed, Vexo can make it.</p><div class="grid">
+<article class="card"><h3>Facts Channels</h3><p>Daily mind-blowing facts with a hook in the first three seconds.</p></article>
+<article class="card"><h3>Story and Horror</h3><p>Atmospheric narrated stories with the deep Rex voice.</p></article>
+<article class="card"><h3>Business and Ads</h3><p>Offers, launches and explainers without a production crew.</p></article>
+<article class="card"><h3>Education</h3><p>Science and history lessons students actually finish watching.</p></article>
+<article class="card"><h3>Gaming</h3><p>High-energy clips and commentary with the young Kai voice.</p></article>
+<article class="card"><h3>Motivation</h3><p>Daily mindset videos with the wise Sage delivery.</p></article></div></section>
+<section id="voices"><p class="eyebrow">VOICES</p><h2>13 Voices</h2><p class="sub">Preview every voice style - speech is generated by your browser.</p><div class="grid voices" id="voiceGrid"></div></section>
+<section id="library"><p class="eyebrow">LIBRARY</p><h2>Your Library</h2><p class="sub">Videos you create are saved in this browser (IndexedDB) - play or download them anytime.</p><div class="grid lib" id="libGrid"></div><p class="status" id="libEmpty">No videos yet. Create your first video above.</p></section>
+<section id="chat"><p class="eyebrow">AI CHAT</p><h2>Ask Vexo</h2><p class="sub">Video ideas, hooks, titles and help using the studio.</p><div class="panel"><div class="chatbox" id="chatBox"><div class="msg ai">Hi, I am Vexo. Ask me for a video idea, a hook, or how tokens work.</div></div><div class="row" style="margin-top:14px"><input id="chatInput" placeholder="Ask Vexo anything..." style="flex:1;min-width:220px"><button class="btn" id="chatSend" type="button">Send</button></div></div></section>
+<section id="autopost"><p class="eyebrow">AUTOPOST</p><h2>AutoPost Queue</h2><p class="sub">Plan your posts locally - add a title, platform and time to your queue.</p><div class="panel"><div class="cols"><div><label for="apTitle">Video title</label><input id="apTitle" placeholder="My new video"></div><div><label for="apPlatform">Platform</label><select id="apPlatform"><option>YouTube Shorts</option><option>TikTok</option><option>Instagram Reels</option><option>Facebook</option><option>X</option></select></div><div><label for="apTime">Date and time</label><input id="apTime" type="datetime-local"></div></div><p><button class="btn" id="apAdd" type="button">Add to AutoPost Queue</button></p><div id="apList"></div></div></section>
+<section id="api"><p class="eyebrow">API</p><h2>Vexo API</h2><p class="sub">Generate a local API key for your Vexo workspace. Keys are stored only in this browser until the hosted API launches.</p><div class="panel"><p class="muted">Your API key:</p><p><code id="apiKey">No key generated yet.</code></p><div class="row"><span><button class="btn" id="apiGen" type="button">Generate API Key</button> <button class="btn ghost" id="apiCopy" type="button">Copy</button> <button class="btn ghost" id="apiRevoke" type="button">Revoke</button></span><span class="muted">Endpoint: POST /api/v1/videos (coming soon)</span></div></div></section>
+<section id="ai-face"><p class="eyebrow">AI FACE</p><h2>Meet the face of Vexo</h2><p class="sub">The glowing blue presenter in every video you create here - animated live, no camera needed.</p><div class="grid"><article class="card"><h3>A Presenter, Instantly</h3><p>No filming - the AI Face fronts your script in every scene.</p></article><article class="card"><h3>Expressive and Alive</h3><p>Blinking eyes, a glowing ring and a moving voice wave, animated in real time.</p></article><article class="card"><h3>Your Brand Character</h3><p>One recognizable face across all your videos.</p></article></div></section>
+<section id="credits"><p class="eyebrow">CREDITS</p><h2>Credits and Token Pricing</h2><p class="sub">By Daim's rules: guests get 100 free tokens plus 1 token every 2 days. Your balance is saved in this browser.</p><div class="grid">
 <article class="card"><h3>6 seconds</h3><p class="price">5 <span>tokens</span></p><p>Quick clips and hooks.</p></article>
 <article class="card"><h3>30 seconds</h3><p class="price">20 <span>tokens</span></p><p>Shorts, reels and TikToks.</p></article>
 <article class="card"><h3>60 seconds</h3><p class="price">30 <span>tokens</span></p><p>Full one-minute videos.</p></article>
 <article class="card"><h3>30 minutes</h3><p class="price">100 <span>tokens</span></p><p>Long-form pricing.</p></article></div>
 <p class="status" style="margin-top:20px">Your guest balance: <span class="balance">100</span> tokens</p></section>
-<section id="billing"><h2>Billing</h2><p class="sub">Two simple plans. Checkout is not live yet.</p><div class="grid">
+<section id="billing"><p class="eyebrow">BILLING</p><h2>Simple plans, honest pricing</h2><p class="sub">Two token plans. Checkout is not live yet.</p><div class="grid">
 <article class="card pop"><span class="tag">CREATOR</span><h3>Creator</h3><p class="price">$30 <span>for 10,000 tokens</span></p><ul><li>10,000 tokens</li><li>All 13 types and 13 voices</li><li>Checkout not live yet</li></ul><button class="btn" type="button" onclick="alert('Checkout is not live yet. Creator is $30 for 10,000 tokens.')">Creator - Checkout Coming Soon</button></article>
 <article class="card"><span class="tag">STUDIO</span><h3>Studio</h3><p class="price">$100 <span>for 50,000 tokens</span></p><ul><li>50,000 tokens</li><li>Best value per token</li><li>Checkout not live yet</li></ul><button class="btn ghost" type="button" onclick="alert('Checkout is not live yet. Studio is $100 for 50,000 tokens.')">Studio - Checkout Coming Soon</button></article>
 <article class="card"><h3>Guests - Free</h3><p class="price">100 <span>free tokens</span></p><ul><li>100 free tokens for guests</li><li>Plus 1 token every 2 days</li><li>Works right now, above</li></ul><a class="btn ghost" href="#create">Create Free Now</a></article></div></section>
-<section id="faq"><h2>Frequently Asked Questions</h2><p class="sub">Everything about standalone Vexo AI.</p>
+<section id="about"><p class="eyebrow">ABOUT</p><h2>Built by Daim, for creators everywhere</h2><p class="sub">Vexo AI started with a simple belief: anyone with an idea should be able to publish a great video today, without a studio, a camera, or a team. So we built the studio into a single page - creation, voices, library, planning and billing together, in premium blue, free to start.</p><div class="stats"><div class="stat"><b>1</b><span>Page, whole studio</span></div><div class="stat"><b>0</b><span>Installs needed</span></div><div class="stat"><b>24/7</b><span>Open in your browser</span></div></div></section>
+<section id="faq"><p class="eyebrow">FAQ</p><h2>Frequently Asked Questions</h2><p class="sub">Everything about standalone Vexo AI.</p>
 <details><summary>What is Vexo AI?</summary><p>Vexo AI is a standalone AI video generator created by Daim, running entirely on vexoai.dpdns.org in your browser.</p></details>
 <details><summary>How many tokens does a video cost?</summary><p>6 seconds costs 5 tokens, 30 seconds costs 20 tokens, 60 seconds costs 30 tokens, and 30 minutes costs 100 tokens. Guests get 100 free tokens plus 1 every 2 days.</p></details>
 <details><summary>What are the billing plans?</summary><p>Creator is 10,000 tokens for $30 and Studio is 50,000 tokens for $100. Checkout is not live yet.</p></details>
 <details><summary>Where are my videos saved?</summary><p>In your browser library on this device. Download the WebM to keep or post it anywhere.</p></details>
 <details><summary>Who created Vexo AI?</summary><p>Vexo AI was created by Daim.</p></details></section>
-<div class="cta"><h2>Your next video is one topic away.</h2><p class="sub">Create it free, right here - guests get 100 tokens plus 1 every 2 days.</p><a class="btn" href="#create">Create My Video Free</a></div>
+<div class="cta"><p class="eyebrow">START TODAY</p><h2>Your next video is one topic away.</h2><p class="sub">Create it free, right here - guests get 100 tokens plus 1 every 2 days.</p><a class="btn" href="#create">Create My Video Free</a></div>
 </main>
 <footer><div class="wrap"><p><strong style="color:#fff">VEXO<span style="color:#38bdf8">AI</span></strong> - Type a topic. Vexo makes your video.</p><p>Created by Daim - vexoai.dpdns.org</p></div></footer>
 <script>
@@ -110,25 +156,21 @@ var VOICES=[['Aria','Warm',1.1,1],['Nova','Bright',1.3,1.05],['Atlas','Deep',0.6
 var COST={6:5,30:20,60:30},selType='Facts';
 function $(id){return document.getElementById(id)}
 var stars=document.querySelector('.stars');for(var i=0;i<90;i++){var d=document.createElement('i');d.style.left=Math.random()*100+'%';d.style.top=Math.random()*100+'%';d.style.animationDelay=(Math.random()*3)+'s';stars.appendChild(d)}
-/* tokens */
 function getTokens(){var t=localStorage.getItem('vexo_tokens'),last=+localStorage.getItem('vexo_last_grant')||0,now=Date.now();if(t===null){t=100;localStorage.setItem('vexo_last_grant',now)}else{t=+t;var grant=Math.floor((now-last)/(2*24*3600*1000));if(grant>0&&last){t+=grant;localStorage.setItem('vexo_last_grant',last+grant*2*24*3600*1000)}}localStorage.setItem('vexo_tokens',t);return t}
 function setTokens(t){localStorage.setItem('vexo_tokens',t);showBalance()}
 function showBalance(){var t=getTokens();document.querySelectorAll('.balance').forEach(function(e){e.textContent=t})}
-/* chips + voices */
 TYPES.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='chip'+(t===selType?' on':'');b.textContent=t;b.onclick=function(){selType=t;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x.textContent===t)})};$('chips').appendChild(b)});
 VOICES.forEach(function(v,i){var o=document.createElement('option');o.value=i;o.textContent=v[0]+' - '+v[1];$('voiceSel').appendChild(o);
 var c=document.createElement('article');c.className='card voice';c.innerHTML='<div class="avatar">'+v[0][0]+'</div><h3>'+v[0]+'</h3><span class="tag">'+v[1]+'</span><p><button class="btn small" type="button">Preview '+v[0]+'</button></p>';c.querySelector('button').onclick=function(){$('voiceSel').value=i;speak('Hi, I am '+v[0]+', your '+v[1].toLowerCase()+' Vexo voice. Let us make a video.',i)};$('voiceGrid').appendChild(c)});
 function speak(text,vi){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text),v=VOICES[vi||0];u.pitch=v[2];u.rate=v[3];var vs=speechSynthesis.getVoices();if(vs.length)u.voice=vs[(vi||0)%vs.length];speechSynthesis.speak(u)}catch(e){}}
 if(window.speechSynthesis)speechSynthesis.getVoices();
 $('previewVoice').onclick=function(){var i=+$('voiceSel').value;speak('Hi, I am '+VOICES[i][0]+'. Type a topic, and Vexo makes your video.',i)};
-/* script */
 function makeScript(topic,type,dur){var n=dur===6?3:dur===30?8:12,hooks={Facts:'Here is what nobody told you about',Story:'This is the story of',Horror:'Do not watch this alone. It begins with',Anime:'In a world beyond imagination,',Gaming:'Gamers, this changes everything:',Motivation:'Listen closely. Your breakthrough starts with',History:'Long ago, history turned on',Science:'Science just revealed the truth about',News:'Breaking now:',Comedy:'You will not believe this:',Business:'Smart money is watching',Sports:'The crowd went silent for',Mystery:'Nobody can explain'};
 var lines=[(hooks[type]||'Discover')+' '+topic+'.'];var mid=['First, look closer - the details are incredible.','Most people miss this completely.','Then everything changes in one moment.','Here is the part that matters most.','Watch what happens next.','This is why it keeps growing.','The evidence speaks for itself.','And it gets even better.','Remember this key idea.','Now you see the full picture.'];
 for(var i=0;lines.length<n-1;i++)lines.push(mid[i%mid.length]);lines.push('Follow for more '+type.toLowerCase()+' videos from Vexo AI.');return lines}
-/* canvas scene */
 var cv=$('canvas'),ctx=cv.getContext('2d');
 function wrapText(text,x,y,maxW,lh){var words=text.split(' '),line='',yy=y;for(var i=0;i<words.length;i++){var test=line+words[i]+' ';if(ctx.measureText(test).width>maxW&&line){ctx.fillText(line,x,yy);line=words[i]+' ';yy+=lh}else line=test}ctx.fillText(line,x,yy);return yy}
-function drawScene(topic,type,line,idx,total,t,prog){var W=540,H=960,g=ctx.createLinearGradient(0,0,0,H);var hue=210+40*Math.sin(t/1400);g.addColorStop(0,'hsl('+hue+',90%,18%)');g.addColorStop(.55,'hsl('+(hue+18)+',85%,10%)');g.addColorStop(1,'#020817');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+function drawScene(topic,type,line,idx,total,t,prog){var W=540,H=960,g=ctx.createLinearGradient(0,0,0,H);var hue=218+14*Math.sin(t/1400);g.addColorStop(0,'hsl('+hue+',90%,18%)');g.addColorStop(.55,'hsl('+(hue+10)+',85%,10%)');g.addColorStop(1,'#020817');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
 for(var i=0;i<70;i++){var sx=(i*97)%W,sy=((i*173)+(t/18*(1+i%3)))%H;ctx.globalAlpha=.35+.65*Math.abs(Math.sin(t/600+i));ctx.fillStyle='#bae6fd';ctx.beginPath();ctx.arc(sx,sy,i%5===0?2.4:1.3,0,7);ctx.fill()}ctx.globalAlpha=1;
 var cx=W/2,cy=330+14*Math.sin(t/520),r=118+6*Math.sin(t/420);
 ctx.strokeStyle='rgba(56,189,248,.8)';ctx.lineWidth=2;ctx.setLineDash([4,12]);ctx.lineDashOffset=-t/30;ctx.beginPath();ctx.arc(cx,cy,r+42,0,7);ctx.stroke();ctx.setLineDash([42,18]);ctx.lineDashOffset=t/40;ctx.beginPath();ctx.arc(cx,cy,r+24,0,7);ctx.stroke();ctx.setLineDash([]);
@@ -138,11 +180,10 @@ ctx.strokeStyle='#bae6fd';ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ct
 ctx.strokeStyle='#fff';ctx.lineWidth=7;ctx.beginPath();for(var x=-62;x<=62;x+=4){var y=cy+58+Math.sin(x/13+t/130)*10*(1-Math.abs(x)/80);x===-62?ctx.moveTo(cx+x,y):ctx.lineTo(cx+x,y)}ctx.stroke();
 ctx.textAlign='center';ctx.fillStyle='#7dd3fc';ctx.font='800 25px Arial';ctx.fillText(type.toUpperCase()+'  -  SCENE '+(idx+1)+'/'+total,cx,86);
 ctx.fillStyle='#fff';ctx.font='900 40px Arial';wrapText(topic,cx,140,470,46);
-ctx.fillStyle='rgba(2,16,48,.72)';var bh=190;ctx.beginPath();ctx.roundRect(34,H-300,W-68,bh,24);ctx.fill();ctx.strokeStyle='rgba(125,211,252,.55)';ctx.lineWidth=2;ctx.stroke();
+ctx.fillStyle='rgba(2,16,48,.72)';ctx.beginPath();ctx.roundRect(34,H-300,W-68,190,24);ctx.fill();ctx.strokeStyle='rgba(125,211,252,.55)';ctx.lineWidth=2;ctx.stroke();
 ctx.fillStyle='#fff';ctx.font='800 35px Arial';wrapText(line,cx,H-238,440,43);
 ctx.fillStyle='rgba(125,211,252,.35)';ctx.fillRect(34,H-64,W-68,10);ctx.fillStyle='#22d3ee';ctx.fillRect(34,H-64,(W-68)*prog,10);
 ctx.fillStyle='#bae6fd';ctx.font='800 23px Arial';ctx.fillText('VEXO AI - vexoai.dpdns.org',cx,H-24)}
-/* IndexedDB library */
 function idb(){return new Promise(function(res,rej){var r=indexedDB.open('vexoDB',1);r.onupgradeneeded=function(){r.result.createObjectStore('videos',{keyPath:'id'})};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})}
 function idbSave(rec){return idb().then(function(db){return new Promise(function(res){var tx=db.transaction('videos','readwrite');tx.objectStore('videos').put(rec);tx.oncomplete=res})})}
 function idbAll(){return idb().then(function(db){return new Promise(function(res){var q=db.transaction('videos').objectStore('videos').getAll();q.onsuccess=function(){res(q.result||[])};q.onerror=function(){res([])}})}).catch(function(){return[]})}
@@ -152,7 +193,6 @@ vids.forEach(function(v){var url=URL.createObjectURL(v.blob),c=document.createEl
 c.innerHTML='<video controls playsinline src="'+url+'"></video><h3></h3><p class="muted"></p><div class="row"><a class="btn small" download="vexo-video.webm" href="'+url+'">Download WebM</a><button class="btn small ghost" type="button">Delete</button></div>';
 c.querySelector('h3').textContent=v.title;c.querySelector('p').textContent=v.type+' - '+v.duration+'s - '+v.voice+' - '+new Date(v.at).toLocaleString();
 c.querySelector('button').onclick=function(){idbDel(v.id).then(renderLib)};$('libGrid').appendChild(c)})})}
-/* create + record */
 var busy=false;
 $('createBtn').onclick=function(){if(busy)return;var topic=$('topic').value.trim()||'An amazing Vexo video',dur=+$('duration').value,cost=COST[dur],bal=getTokens(),vi=+$('voiceSel').value;
 if(bal<cost){$('status').textContent='Not enough tokens: need '+cost+', you have '+bal+'. Guests get +1 every 2 days; billing checkout is not live yet.';return}
@@ -176,10 +216,9 @@ drawScene(topic,selType,lines[idx],idx,lines.length,el,prog);$('prog').value=pro
 $('status').textContent='Creating '+selType+' video... scene '+(idx+1)+' of '+lines.length+' ('+Math.ceil(dur-el/1000)+'s left, '+cost+' tokens used)';
 if(el<dur*1000)requestAnimationFrame(frame);else{drawScene(topic,selType,lines[lines.length-1],lines.length-1,lines.length,el,1);try{speechSynthesis.cancel()}catch(e){}if(rec&&rec.state!=='inactive')rec.stop();else{$('status').textContent='Preview finished (recording not supported in this browser).';finish()}}}
 requestAnimationFrame(frame)};
-/* chat */
 function chatReply(q){q=q.toLowerCase();var topic=$('topic').value.trim();
 if(/token|cost|price|credit|billing|pay/.test(q))return 'Token costs: 6s = 5, 30s = 20, 60s = 30, 30min = 100. Guests get 100 free plus 1 every 2 days. Creator is $30 for 10,000 tokens and Studio is $100 for 50,000 - checkout is not live yet. Your balance is '+getTokens()+' tokens.';
-if(/idea|topic|suggest/.test(q))return 'Try one of these: "5 facts about '+ (topic||'space') +'", a 30-second '+selType+' video with a strong hook, or a mystery story with Rex voice. Type it in Create and press Create My Video.';
+if(/idea|topic|suggest/.test(q))return 'Try one of these: "5 facts about '+(topic||'space')+'", a 30-second '+selType+' video with a strong hook, or a mystery story with Rex voice. Type it in Create and press Create My Video.';
 if(/hook|title/.test(q))return 'Strong hook formula: "Nobody told you this about '+(topic||'this topic')+'..." Put the surprising part in the first 3 seconds, then deliver the payoff.';
 if(/voice/.test(q))return 'There are 13 voices - Aria, Nova, Atlas, Echo, Luna, Orion, Vega, Kai, Zara, Milo, Ivy, Rex and Sage. Preview them in the Voices section.';
 if(/download|save|library/.test(q))return 'After creating, use Download Video (WebM). Every video is also saved in your Library in this browser.';
@@ -191,11 +230,9 @@ function sendChat(){var v=$('chatInput').value.trim();if(!v)return;$('chatInput'
 var m=document.createElement('div');m.className='msg me';m.textContent=v;b.appendChild(m);
 var a=document.createElement('div');a.className='msg ai';a.textContent=chatReply(v);b.appendChild(a);b.scrollTop=b.scrollHeight}
 $('chatSend').onclick=sendChat;$('chatInput').addEventListener('keydown',function(e){if(e.key==='Enter')sendChat()});
-/* autopost */
 function getQueue(){try{return JSON.parse(localStorage.getItem('vexo_autopost')||'[]')}catch(e){return[]}}
 function renderQueue(){var q=getQueue();$('apList').innerHTML=q.length?'':'<p class="muted">Queue is empty.</p>';q.forEach(function(it,i){var d=document.createElement('div');d.className='item';d.innerHTML='<span></span><button class="btn small ghost" type="button">Remove</button>';d.querySelector('span').textContent=it.title+' - '+it.platform+' - '+(it.time?new Date(it.time).toLocaleString():'no time set');d.querySelector('button').onclick=function(){q.splice(i,1);localStorage.setItem('vexo_autopost',JSON.stringify(q));renderQueue()};$('apList').appendChild(d)})}
 $('apAdd').onclick=function(){var t=$('apTitle').value.trim()||$('topic').value.trim()||'My Vexo video';var q=getQueue();q.push({title:t,platform:$('apPlatform').value,time:$('apTime').value});localStorage.setItem('vexo_autopost',JSON.stringify(q));$('apTitle').value='';renderQueue()};
-/* api key */
 function showKey(){var k=localStorage.getItem('vexo_api_key');$('apiKey').textContent=k||'No key generated yet.'}
 $('apiGen').onclick=function(){var a=new Uint8Array(24);crypto.getRandomValues(a);var k='vexo_'+Array.from(a).map(function(x){return x.toString(16).padStart(2,'0')}).join('');localStorage.setItem('vexo_api_key',k);showKey()};
 $('apiCopy').onclick=function(){var k=localStorage.getItem('vexo_api_key');if(k&&navigator.clipboard)navigator.clipboard.writeText(k)};
